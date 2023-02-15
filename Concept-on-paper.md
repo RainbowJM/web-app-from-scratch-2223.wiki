@@ -7,7 +7,7 @@ See below for the first concept:
 The next picture will be the breakdown of the HTML of the concept:
 ![IMG_2359](https://user-images.githubusercontent.com/59873140/219175066-a2f9c925-8db0-4084-9ccb-6e54da43b2fe.jpeg)
 
-<img> will have the logo of the website.
+'<img>' will have the logo of the website.
 <div> in the <header will be a search bar.
 <h3> will fetch and display the author name.
 <p> will fetch and display the bio of the author.
