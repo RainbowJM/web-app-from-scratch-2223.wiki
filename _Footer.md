@@ -1,1 +1,1 @@
-Jevona Magdalena
+Jevona Magdalena || Minor Web Design & Development 2023
